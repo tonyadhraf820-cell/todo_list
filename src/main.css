@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+body {
+  display: flex;
+  gap: 30px;
+}
+nav {
+  background-color: #003153;
+  width: 300px;
+  height: 100vh;
+  color: #73c2fb;
+  padding: 20px;
+}
+.container {
+  width: 100%;
+  height: fit-content;
+}
+.todoDetails {
+  background-color: #4682b4;
+  padding: 20px;
+  margin: 30px;
+  color: #7df9ff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-transform: capitalize;
+  font-size: 1.7em;
+}
+.todoTitle {
+  color: red;
+  font-size: 1.7em;
+  font-weight: bold;
+}
+.todoFinished {
+  background-color: #0c0c6c;
+  padding: 10px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.todoDelete {
+  background-color: #0c0c6c;
+  padding: 10px 30px;
+  border-radius: 20px;
+  cursor: pointer;
+}

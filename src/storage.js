@@ -4,6 +4,7 @@ export function saveProjects(projects) {
   const stringProjects = JSON.stringify(projects);
   localStorage.setItem("projects", stringProjects);
 }
+
 export function loadProjects() {
   if (localStorage.getItem("projects") === null) return;
 

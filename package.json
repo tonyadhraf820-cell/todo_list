@@ -21,6 +21,8 @@
   },
   "homepage": "https://github.com/tonyadhraf820-cell/todo_list#readme",
   "devDependencies": {
+    "css-loader": "^7.1.5",
+    "style-loader": "^4.0.0",
     "webpack": "^5.114.4",
     "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.4.1",
