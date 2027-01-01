@@ -9,14 +9,11 @@ let myArr = [];
 if (savedProjects) {
   myArr = savedProjects;
 } else {
-  const myProject = new Project("one");
-  myProject.addTodo("first", "des", "11/2", 1);
-  const myProject2 = new Project("two");
-  myProject2.addTodo("second", "des", "11/2", 1);
-  myProject2.addTodo("third", "des", "22/1", 1);
-  myArr = [myProject, myProject2];
+  const myProject = new Project("All");
+  myArr = [myProject];
   saveProjects(myArr);
 }
 export { myArr };
+
 loadDom();
 console.log(myArr);

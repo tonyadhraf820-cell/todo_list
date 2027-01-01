@@ -15,6 +15,33 @@ nav {
   color: #73c2fb;
   padding: 20px;
 }
+button {
+  background-color: blue;
+  color: white;
+  width: 100px;
+  height: 30px;
+  margin-top: 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+dialog {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+}
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+input {
+  padding: 10px;
+  margin: 10px;
+}
+dialog button {
+  margin-top: 0;
+}
 .container {
   width: 100%;
   height: fit-content;

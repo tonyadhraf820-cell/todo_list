@@ -1,3 +1,5 @@
+import { saveProjects } from "./storage.js";
+import { myArr } from "./index.js";
 export class Todo {
   constructor(title, description, dueDate, priority, id, finished) {
     this.title = title;
@@ -20,10 +22,11 @@ export class Project {
   }
   addTodo(title, description, dueDate, priority) {
     this.todosArray.push(new Todo(title, description, dueDate, priority));
-    console.log(this.todosArray);
+    saveProjects(myArr);
   }
 
   removeTodo(todoId) {
     this.todosArray = this.todosArray.filter((todo) => todo.id !== todoId);
+    saveProjects(myArr);
   }
 }

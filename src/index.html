@@ -6,6 +6,21 @@
     <title>Document</title>
   </head>
   <body>
+    <dialog id="todo-dialog">
+      <form method="dialog" id="todo-form">
+        <h3>New Todo</h3>
+        <input type="text" id="title-input" placeholder="Title" required />
+        <input type="text" id="desc-input" placeholder="Description" />
+        <input type="date" id="date-input" placeholder="Due Date" />
+        <input type="number" id="priority-input" placeholder="Priority" />
+        <input type="text" id="project-input" placeholder="Project" />
+
+        <div>
+          <button type="button" id="cancel-btn">Cancel</button>
+          <button type="submit">Add</button>
+        </div>
+      </form>
+    </dialog>
     <script src="./index.js"></script>
   </body>
 </html>
